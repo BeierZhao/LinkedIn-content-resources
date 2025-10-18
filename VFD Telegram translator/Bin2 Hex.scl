@@ -1,0 +1,36 @@
+﻿FUNCTION "Bin2 Hex" : Void
+{ S7_Optimized_Access := 'TRUE' }
+VERSION : 0.1
+   VAR_INPUT 
+      input : Array[0..15] of Bool;
+   END_VAR
+
+   VAR_OUTPUT 
+      output : Word;
+   END_VAR
+
+   VAR_TEMP 
+      TmpWord : Word;
+   END_VAR
+
+
+BEGIN
+	    #TmpWord.%X0 := #input[0];
+	    #TmpWord.%X1 := #input[1];
+	    #TmpWord.%X2 := #input[2];
+	    #TmpWord.%X3 := #input[3];
+	    #TmpWord.%X4 := #input[4];
+	    #TmpWord.%X5 := #input[5];
+	    #TmpWord.%X6 := #input[6];
+	    #TmpWord.%X7 := #input[7];
+	    #TmpWord.%X8 := #input[8];
+	    #TmpWord.%X9 := #input[9];
+	    #TmpWord.%X10 := #input[10];
+	    #TmpWord.%X11 := #input[11];
+	    #TmpWord.%X12 := #input[12];
+	    #TmpWord.%X13 := #input[13];
+	    #TmpWord.%X14 := #input[14];
+	    #TmpWord.%X15 := #input[15];
+	    #output := #TmpWord;
+END_FUNCTION
+
